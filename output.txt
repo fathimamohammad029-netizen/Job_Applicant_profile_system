@@ -1,0 +1,29 @@
+Candidate 1
+Name: Ali
+DOB: 10-05-2000
+Phone: 9876543210
+Email: ali@email.com
+Degree: B.Tech
+University: JNTU
+Graduation Year: 2022
+CGPA: 8.5
+Company: TCS
+Role: Developer
+Experience: 6 years
+Skills: Python
+Eligible for Senior Role
+
+Candidate 2
+Name: Ravi
+DOB: 12-08-2001
+Phone: 9876500000
+Email: ravi@email.com
+Degree: B.Tech
+University: JNTU
+Graduation Year: 2023
+CGPA: 8.0
+Company: Infosys
+Role: Tester
+Experience: 2 years
+Skills: Java
+Eligible for Junior Role
